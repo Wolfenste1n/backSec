@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>User Dashboard</h1>
+            <h1>Backend Second Assignment</h1>
+            <p class="subtitle">
+              by Madiyar Kenzhebayev SE-2407
+            </p>
+        </header>
+
+        <div class="control-panel">
+            <button id="generateUser" class="btn-generate">Generate New User</button>
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <span>Loading...</span>
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <div class="card">
+                <div class="card-header">
+                    <h2>User Profile</h2>
+                </div>
+                <div class="card-body">
+                    <div class="profile-container">
+                        <div class="profile-image">
+                            <img id="profilePicture" src="https://via.placeholder.com/150" alt="Profile">
+                        </div>
+                        <div class="profile-details">
+                            <h3 id="userName">Loading...</h3>
+                            <p id="userEmail">Loading...</p>
+                            <div class="detail-item">
+                                <span class="detail-label">Gender:</span>
+                                <span id="userGender">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Age:</span>
+                                <span id="userAge">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Date of Birth:</span>
+                                <span id="userDob">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Phone:</span>
+                                <span id="userPhone">Loading...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Location</h2>
+                </div>
+                <div class="card-body">
+                    <div class="detail-item">
+                        <span class="detail-label">City:</span>
+                        <span id="userCity">Loading...</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Country:</span>
+                        <span id="userCountry">Loading...</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Address:</span>
+                        <span id="userAddress">Loading...</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Country Information</h2>
+                </div>
+                <div class="card-body">
+                    <div class="country-container">
+                        <div class="flag-container">
+                            <img id="countryFlag" src="" alt="Flag" style="width: 100%; max-width: 200px;">
+                        </div>
+                        <div class="country-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Capital:</span>
+                                <span id="countryCapital">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Language:</span>
+                                <span id="countryLanguage">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Currency:</span>
+                                <span id="countryCurrency">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Population:</span>
+                                <span id="countryPopulation">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Region:</span>
+                                <span id="countryRegion">Loading...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Exchange Rates</h2>
+                </div>
+                <div class="card-body">
+                    <div class="rates-container">
+                        <div class="rate-card">
+                            <div class="rate-info">
+                                <h4>US Dollar (USD)</h4>
+                                <p class="rate-value" id="usdRate">Loading...</p>
+                            </div>
+                        </div>
+                        <div class="rate-card">
+                            <div class="rate-info">
+                                <h4>Kazakhstani Tenge (KZT)</h4>
+                                <p class="rate-value" id="kztRate">Loading...</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="last-updated" id="exchangeLastUpdated"></p>
+                </div>
+            </div>
+
+            <div class="card" style="grid-column: 1 / -1;">
+                <div class="card-header">
+                    <h2>Top News</h2>
+                </div>
+                <div class="card-body">
+                    <div class="news-container" id="newsContainer">
+                        <div class="news-placeholder">
+                            <p>Loading news...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>User Dashboard &copy; 2025</p>
+            <p class="api-credits">Powered by Random User, REST Countries, ExchangeRate, and News APIs</p>
+            <p class="api-credits">Developed by Madiyar Kenzhebayev SE-2407</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
